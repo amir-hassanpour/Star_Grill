@@ -16,6 +16,10 @@ Star Grill POS is a restaurant point-of-sale application that supports order man
 
 > **Production deployment:** The system is currently deployed and actively used at **two restaurant locations**.
 
+## Demo Video
+
+[Watch the Star Grill POS demo on YouTube](https://youtu.be/T33Spu0jczg)
+
 ## Core Capabilities
 
 - Create and manage customer orders
